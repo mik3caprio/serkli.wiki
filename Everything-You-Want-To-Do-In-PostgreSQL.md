@@ -1,5 +1,3 @@
-### Everything You Want To Do In PostgreSQL
-
 You may find that you need to stop or start your database server. You could try either of these to see if an instance of the DB server is running:
 
     ps auxwww | grep postgres
